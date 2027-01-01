@@ -1,6 +1,6 @@
 # Acheter ou louer
 
-Combien puis-je emprunter, et vaut-il mieux acheter ou louer ? Un ordre de grandeur, pas un conseil.
+Une simulation immobilière en quatre étapes : revenus, projet et prêt, capacité d'achat avec échéancier mois par mois, puis achat contre location. Un ordre de grandeur, pas un conseil.
 
 Toute l'appli tient dans `index.html` : aucune installation, aucun serveur, aucune donnée envoyée.
 
